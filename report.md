@@ -1,0 +1,1 @@
+I learnt how to clone github repositories to my local machine. I also learnt how to use the Git commands.I also learnt how to use semantic HTML to create webpages.
